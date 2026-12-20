@@ -4,12 +4,12 @@
 <p align="center">
   <a href="https://jeremiah-bankole.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/jeremiah-bankole"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:bankolejeremiahadeoye@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:jeremiahiasngu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Adeoye-J&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+</p> -->
 
 ---
 
@@ -101,4 +101,4 @@ Alongside engineering, I'm the **founder of TechGeek** and lead **EduCustom** an
 
 I'm always open to conversations about engineering, building in tech, and opportunities.
 
-📧 [bankolejeremiahadeoye@gmail.com](mailto:bankolejeremiahadeoye@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/jeremiah-bankole) · 🌐 [Portfolio](https://jeremiah-bankole.vercel.app)
+📧 [bankolejeremiahadeoye@gmail.com](mailto:jeremiahiasngu@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/jeremiah-bankole) · 🌐 [Portfolio](https://jeremiah-bankole.vercel.app)
