@@ -1,5 +1,5 @@
 <h1 align="center">Jeremiah Bankole</h1>
-<h3 align="center">Backend Engineer · Founder, TechGeek · Building scalable systems and the people who build them</h3>
+<h3 align="center">Software Engineer · Founder, TechGeek · Building scalable systems and the people who build them</h3>
 
 <p align="center">
   <a href="https://jeremiah-bankole.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
