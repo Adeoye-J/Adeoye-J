@@ -1,4 +1,4 @@
-<h1 align="center">Jeremiah Bankole</h1>
+<h1 align="center">Jeremiah Bankole A.</h1>
 <h3 align="center">Software Engineer · Founder, TechGeek · Building scalable systems and the people who build them</h3>
 
 <p align="center">
