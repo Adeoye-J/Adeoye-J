@@ -19,7 +19,7 @@ I'm a software engineer who is happiest working on the backend: designing APIs, 
 
 I started in the MERN ecosystem and have taken products from idea to production, including authentication and role-based access control, payment integrations, file handling, and cloud deployments. That full-lifecycle experience shapes how I build backend systems: I think about the people consuming an API, the failure modes of a service, and the engineer who will maintain the code a year from now.
 
-Alongside engineering, I'm the **founder of TechGeek** and lead **EduCustom** and **Code with Jeremiah**, learning platforms that help people at every level get into tech. Teaching and mentoring keep my fundamentals sharp and have made me a clearer communicator, writer, and collaborator.
+Alongside engineering, I'm the **founder of TechGeek** and **Code with Jeremiah**, learning platforms that help people at every level get into tech. Teaching and mentoring keep my fundamentals sharp and have made me a clearer communicator, writer, and collaborator.
 
 **What I'm focused on**
 
